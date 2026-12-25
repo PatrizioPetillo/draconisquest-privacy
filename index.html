@@ -26,14 +26,14 @@
 <body>
 <main>
   <h1>Privacy Policy — DraconisQuest</h1>
-  <p class="muted">Ultimo aggiornamento: 25 Agosto 2026</p>
+  <p class="muted">Ultimo aggiornamento: 25 Dicembre 2026</p>
 
   <p>Questa informativa descrive come l'applicazione <strong>DraconisQuest</strong>, sviluppata da
   <strong>DomusDraconis</strong> (di Petillo Patrizio), tratta i dati delle persone che la utilizzano.
   L'App è un gioco di ruolo narrativo con un Dungeon Master basato su intelligenza artificiale.</p>
 
   <p>DraconisQuest è pensata nel rispetto della privacy: <strong>non richiede registrazione né account</strong>,
-  ed i tuoi personaggi e progressi restano salvati <strong>sul tuo dispositivo</strong>. Non raccogliamo i tuoi dati per profilarti e non mostriamo pubblicità. Utilizziamo statistiche di utilizzo anonime e aggregate (tramite Firebase Analytics) al solo scopo di capire come viene usata l'App e migliorarla; questi dati non ti identificano personalmente.</p>
+  ed i tuoi personaggi e progressi sono salvati <strong>sul tuo dispositivo</strong>. I testi scambiati con il Narratore vengono <strong>conservati per 30 giorni</strong> per migliorare il gioco, come spiegato più sotto. Non raccogliamo i tuoi dati per profilarti e non mostriamo pubblicità. Utilizziamo statistiche di utilizzo anonime e aggregate (tramite Firebase Analytics) al solo scopo di capire come viene usata l'App e migliorarla; questi dati non ti identificano personalmente.</p>
 
   <h2>1. Titolare del trattamento</h2>
   <p>Titolare del trattamento è <strong>DomusDraconis</strong> — <span class="muted">di Petillo Patrizio</span>.<br>
@@ -42,8 +42,8 @@
   <h2>2. Quali dati trattiamo</h2>
   <ul>
     <li><strong>Statistiche di utilizzo anonime</strong> — per capire come viene usata l'App e migliorarla, raccogliamo tramite Firebase Analytics (Google) eventi di utilizzo aggregati e anonimi: ad esempio la creazione di un personaggio, l'inizio o il completamento di un'avventura, la visualizzazione della schermata di abbonamento. Questi dati non contengono il tuo nome, la tua email o i contenuti delle tue partite, e sono associati soltanto a un identificatore tecnico dell'installazione (App Instance ID), non alla tua identità. Sono utilizzati esclusivamente in forma aggregata per analisi statistiche.
-    <li><strong>Dati salvati sul dispositivo</strong> — personaggi, partite, progressi, preferenze. Restano in locale
-    (memoria dell'App) e non vengono trasmessi a noi né a server di nostra proprietà.</li>
+    <li><strong>Dati salvati sul dispositivo</strong> — personaggi, partite, progressi, preferenze. Sono salvati in locale
+    (memoria dell'App). A ogni turno la parte che serve al Narratore (scheda del personaggio, riassunto e ultimi messaggi) viene inviata insieme alla tua azione.</li>
     <li><strong>Immagini per il ritratto del personaggio (avatar)</strong> — se scegli di associare un'immagine a un
     personaggio, l'App accede alla fotocamera e alle immagini del tuo dispositivo. Le immagini restano archiviate
     <strong>esclusivamente in locale</strong>, sul tuo telefono, e non lasciano il dispositivo (vedi la sezione dedicata più sotto).</li>
@@ -65,10 +65,12 @@
   </ul>
   <p class="nota">Non raccogliamo nome, email, posizione, rubrica, né dati di profilazione. Utilizziamo esclusivamente Firebase Analytics (Google) per statistiche di utilizzo anonime e aggregate, come descritto sopra; Firebase Analytics può raccogliere l'identificatore pubblicitario del dispositivo (Advertising ID) esclusivamente a fini di analisi statistica aggregata sull'utilizzo dell'App. Non utilizziamo questo identificatore per mostrare annunci, per marketing o per profilazione pubblicitaria: l'App non contiene pubblicità e non condivide dati con partner pubblicitari.</p>
 
-  <p class="nota">Il nostro server intermedio (Cloudflare Workers) si limita a <strong>inoltrare</strong> le tue
-  richieste al servizio IA per consegnarti la risposta: <strong>non conserva i contenuti dei tuoi messaggi</strong> né
-  li registra sui nostri sistemi. I contenuti transitano soltanto per essere elaborati da Google Gemini, che li tratta
-  secondo la propria informativa.</p>
+  <p class="nota">Il nostro server intermedio (Cloudflare Workers) inoltra le tue richieste al servizio IA e
+  <strong>conserva per 30 giorni i testi dei turni</strong>: ciò che scrivi, la scheda del personaggio e la risposta del
+  Narratore. Dopo 30 giorni vengono cancellati in automatico. Li leggiamo solo per trovare errori e migliorare il gioco.
+  Insieme ai testi non salviamo il tuo indirizzo IP né un tuo identificativo. Alcuni estratti possono essere conservati
+  più a lungo per le prove di qualità. Ti chiediamo di <strong>non scrivere dati personali</strong> nelle tue azioni di gioco.
+  Google Gemini tratta i contenuti secondo la propria informativa.</p>
 
   <h2>3. Immagini per il ritratto del personaggio (avatar)</h2>
   <p>DraconisQuest ti consente di personalizzare i tuoi personaggi associando loro un'immagine scelta dalla galleria
@@ -93,6 +95,7 @@
     <li><strong>Gestire gli abbonamenti</strong>: esecuzione del contratto e adempimenti di legge.</li>
     <li><strong>Sicurezza e funzionamento tecnico</strong> (es. protezione del server intermedio da abusi, consegna
     degli aggiornamenti): legittimo interesse (art. 6.1.f GDPR).</li>
+    <li><strong>Controllo della qualità sui testi dei turni conservati</strong>: legittimo interesse a correggere errori e migliorare il servizio (art. 6.1.f GDPR). Puoi opporti scrivendoci.</li>
     <li><strong>Statistiche di utilizzo anonime (analisi aggregata per migliorare l'App)</strong>: legittimo interesse a comprendere e migliorare il servizio (art. 6.1.f GDPR). I dati sono anonimi/aggregati e non permettono di identificarti.</li>
   </ul>
 
@@ -108,12 +111,12 @@
   </ul>
 
   <h2>5a. Eliminazione dei dati</h2>
-  <p>DraconisQuest (DomusDraconis) raccoglie dati di utilizzo anonimi (interazioni nell'app tramite Firebase Analytics) e la cronologia degli acquisti (tramite RevenueCat) per gestire gli abbonamenti. 
+  <p>DraconisQuest (DomusDraconis) raccoglie dati di utilizzo anonimi (interazioni nell'app tramite Firebase Analytics), i testi dei turni di gioco (per 30 giorni) e la cronologia degli acquisti (tramite RevenueCat) per gestire gli abbonamenti. 
     Non raccogliamo nome, email o altri dati personali identificativi.
 <strong>Come richiedere l'eliminazione dei tuoi dati:</strong>
 Invia una email a <strong>domusdraconis06@gmail.com</strong> con oggetto <italic>"Richiesta eliminazione dati"</italic>. Elaboreremo la richiesta entro 30 giorni.</p>
   <ul>
-    <li><strong>Dati eliminati:</strong> — dati di utilizzo (eventi analytics) e identificatori tecnici associati al tuo dispositivo/installazione.</li>
+    <li><strong>Dati eliminati:</strong> — dati di utilizzo (eventi analytics) e identificatori tecnici associati al tuo dispositivo/installazione. Per i testi dei turni indica il nome del personaggio, l'avventura e il giorno: senza account è il solo modo che abbiamo per ritrovarli.</li>
     <li><strong>Dati conservati:</strong> la cronologia degli acquisti può essere conservata per il tempo richiesto da obblighi fiscali e contabili, come previsto dalla legge.</li>
   </ul>
 <p>Puoi anche disinstallare l'app per interrompere ogni raccolta di dati futura.</p>
@@ -129,7 +132,7 @@ Invia una email a <strong>domusdraconis06@gmail.com</strong> con oggetto <italic
     <li>I dati di acquisto sono conservati da RevenueCat e dallo store per il tempo necessario alla gestione
     dell'abbonamento e agli obblighi di legge.</li>
     <li>I contenuti inviati all'IA sono trattati per generare la risposta e gestiti secondo i termini di Google; il
-    nostro server intermedio non li conserva.</li>
+    nostro server intermedio li conserva per 30 giorni, poi li cancella in automatico; alcuni estratti possono essere conservati più a lungo per le prove di qualità.</li>
   </ul>
 
   <h2>8. I tuoi diritti</h2>
